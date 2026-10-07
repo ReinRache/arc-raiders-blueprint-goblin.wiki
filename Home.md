@@ -24,19 +24,20 @@ Getting your data into the app is quick and easy:
 
 ---
 
-## 2. Mastering the 4 Tracking States & Friends Sync
+## 2. Mastering the 4 Tracking States
 
 The app uses a 4-state tracking system designed to streamline trading and crafting coordination with your friends directory. 
 
-* **Unowned:** You haven't found or unlocked the blueprint yet.
-* **Want:** You are actively hunting for this blueprint to craft key gear.
-* **Owned:** You have secured the blueprint for your own use.
+<img width="590" height="178" alt="4 Item States" src="https://github.com/user-attachments/assets/e2418f56-336a-4abe-ab4e-965ffa0607d9" />
+
+* **Unowned:** You haven't unlocked the blueprint yet.
+* **Want:** You are actively hunting for this blueprint for your collection.
+* **Owned:** You have already learned this blueprint.
 * **Have:** You have extra duplicate copies available to trade or gift to squadmates.
 
-### How it Supercharges Your Friends List
-When combined with the **friends directory**, these states transform from simple checkmarks into a collaborative tool:
-* **Instant Matchmaking for Trades:** Filter or view your friends' lists to see who has a surplus (`Have`) of a blueprint you `Want`.
-* **Squad Coordination:** Eliminate guesswork before a raid by instantly checking who needs specific tier drops, ensuring duplicate blueprints go to the players who need them most.
+### Highlighted Trades
+<img width="234" height="58" alt="Sync All Button" src="https://github.com/user-attachments/assets/40092dc3-c582-4a11-9885-388012e9d675" />
 
-> 📷 **[Placeholder for Screenshot: State-cycling buttons in action next to the friends directory sidebar]**Welcome to the arc-raiders-blueprint-goblin wiki!
+Once you hit Sync All, your collection status is compared with all of those on the server. If any of your friends have favorable trades available for you, those icons will be highlighted.
+
 
