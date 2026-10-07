@@ -43,9 +43,11 @@ Changing the state is as simple as just clicking the tile.
 Once you hit Sync All, your collection status is compared with all of those on the server. If any of your friends have favorable trades available for you, those icons will be highlighted with a colored border. Hover the icon to see which friend the highlight is referring to.
 
 A thin Cyan outline means you have a spare blueprint that your friend could use.
+
 <img width="153" height="183" alt="Thin Cyan Outline" src="https://github.com/user-attachments/assets/603f1e0f-22e3-430c-84b2-10e1c08c29fe" />
 
 Thick Cyan borders mean your friend Wants that blueprint.
+
 <img width="147" height="179" alt="Thick Cyan Outline" src="https://github.com/user-attachments/assets/92fe658d-93cf-49fc-9a01-96309ed4aecb" />
 
 A thin Green outline means your friend has a spare you could use.
