@@ -7,7 +7,6 @@ Welcome to the **Arc Raiders Blueprint Goblin** wiki! This quick guide will help
 ---
 
 ## 1. Importing Your Collection
-<img width="230" height="50" alt="Scan Collection Button" src="https://github.com/user-attachments/assets/1c6c3303-fcf4-44a1-9bc5-a7882c4472e7" />
 
 Getting your data into the app is quick and easy:
 
@@ -18,6 +17,8 @@ Getting your data into the app is quick and easy:
   * *Follow Dialog Instructions* It will warn you if the dimensions are off, the screenshot is old, or it can't find the icons.
   * *Manually add your Wants* Click once on any Unowned blueprints to set them to Want to signal to your friends you are looking for it.
   * *Manually add your Haves* If you have any extra copies of blueprints, click on any of your Owned blueprints to cycle them to Have signaling to your friends that you "have a spare" copy of the blueprint to share.
+
+<img width="230" height="50" alt="Scan Collection Button" src="https://github.com/user-attachments/assets/1c6c3303-fcf4-44a1-9bc5-a7882c4472e7" />
 
 <img width="903" height="1185" alt="ScreenshotHelper" src="https://github.com/user-attachments/assets/3e8337a6-aa0c-48a2-a074-490f2433b3c2" />
 
