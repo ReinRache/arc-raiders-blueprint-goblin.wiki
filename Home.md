@@ -1,4 +1,5 @@
-<img width="512" height="512" alt="ARBG_Logo" src="https://github.com/user-attachments/assets/7b361853-56cf-4e85-a489-4cdd788f1cae" />
+<img width="128" height="128" alt="ARBG_Logo" src="https://github.com/user-attachments/assets/7b361853-56cf-4e85-a489-4cdd788f1cae" />
+
 ## Getting Started with Arc Raiders Blueprint Goblin
 
 Welcome to the **Arc Raiders Blueprint Goblin** wiki! This quick guide will help you get your collection ready to go in minutes so you can coordinate shares with your squad.
