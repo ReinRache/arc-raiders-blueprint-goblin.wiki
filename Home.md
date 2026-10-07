@@ -35,9 +35,19 @@ The app uses a 4-state tracking system designed to streamline trading and crafti
 * **Owned:** You have already learned this blueprint.
 * **Have:** You have extra duplicate copies available to trade or gift to squadmates.
 
+Changing the state is as simple as just clicking the tile.
+
 ### Highlighted Trades
 <img width="234" height="58" alt="Sync All Button" src="https://github.com/user-attachments/assets/40092dc3-c582-4a11-9885-388012e9d675" />
 
-Once you hit Sync All, your collection status is compared with all of those on the server. If any of your friends have favorable trades available for you, those icons will be highlighted.
+Once you hit Sync All, your collection status is compared with all of those on the server. If any of your friends have favorable trades available for you, those icons will be highlighted with a colored border. Hover the icon to see which friend the highlight is referring to.
 
+A thin Cyan outline means you have a spare blueprint that your friend could use.
+<img width="153" height="183" alt="Thin Cyan Outline" src="https://github.com/user-attachments/assets/603f1e0f-22e3-430c-84b2-10e1c08c29fe" />
 
+Thick Cyan borders mean your friend Wants that blueprint.
+<img width="147" height="179" alt="Thick Cyan Outline" src="https://github.com/user-attachments/assets/92fe658d-93cf-49fc-9a01-96309ed4aecb" />
+
+A thin Green outline means your friend has a spare you could use.
+
+A thick Green outline means your friend has a spare that you Want.
