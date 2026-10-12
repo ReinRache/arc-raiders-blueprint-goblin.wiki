@@ -11,8 +11,9 @@ Welcome to the **Arc Raiders Blueprint Goblin** wiki! This quick guide will help
 Getting your data into the app is quick and easy:
 
 * **Open your Blueprints Collection in Arc Raiders** Navigate to the Workshop tab at the top and hit the Blueprints button at the bottom.
-  * *Take a TOP screenshot* Make sure you're scrolled to the top of the collection and take a screenshot.
-  * *Take a BOTTOM screenshot* Make sure you're scrolled to the bottom of the collection and take a screenshot.
+  * *Take a BLUEPRINTS screenshot*
+  * *Take a STENCILS screenshot*
+  * *Take a DESIGNS screenshot*
 * **Click Scan Collection Screenshots in the ARBG App** It is the yellow button in the lower-right corner of the interface.
   * *Follow Dialog Instructions* It will warn you if the dimensions are off, the screenshot is old, or it can't find the icons.
   * *Manually add your Wants* Click once on any Unowned blueprints to set them to Want to signal to your friends you are looking for it.
