@@ -21,6 +21,7 @@ Getting your data into the app is quick and easy:
 
 <img width="230" height="50" alt="Scan Collection Button" src="https://github.com/user-attachments/assets/1c6c3303-fcf4-44a1-9bc5-a7882c4472e7" />
 
+
 <img width="616" height="347" alt="Open Blueprints Helper" src="https://github.com/user-attachments/assets/edc62017-f046-406b-af47-5dacc78d8df9" />
 
 
